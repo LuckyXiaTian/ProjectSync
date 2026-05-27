@@ -1,0 +1,42 @@
+# Python cache
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Data files
+**/*.fits
+**/*.npy
+**/*.npz
+**/*.h5
+**/*.hdf5
+
+# Model weights
+**/*.pth
+**/*.pt
+**/*.ckpt
+
+# Training outputs
+**/outputs/
+**/outputs3/
+**/checkpoints/
+**/runs/
+**/wandb/
+**/batch_predictions/
+**/logs/
+**/results/
+**/figures/
+
+# Logs
+**/*.log
+
+# System / editor
+**/.vscode/
+**/.idea/
+.DS_Store
+Thumbs.db
+
+# Env
+**/.venv/
+**/env/
+**/venv/
